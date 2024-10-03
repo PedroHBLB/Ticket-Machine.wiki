@@ -4,18 +4,18 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas
 mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
-# 1.1 Catálogo dos Atores
+## 1.1 Catálogo dos Atores
 
 | Ator    | Descrição                          |
 |---------|------------------------------------|
 | Cliente | Usuário da máquina de vender bilhetes |
 
-# 1.2 Diagrama dos Caso de Uso
+## 1.2 Diagrama dos Caso de Uso
 ![Diagrama de Caso de Uso](https://github.com/PedroHBLB/Ticket-Machine/blob/main/img/Diagram%20dos%20Caso%20de%20Uso.png)
 
-# 1.3 Especificação dos Casos de Uso
+## 1.3 Especificação dos Casos de Uso
 
-# 1.3.1 CSU01 – Inserir dinheiro
+### 1.3.1 CSU01 – Inserir dinheiro
 
 |                       |                                                |
 |-----------------------|------------------------------------------------|
@@ -30,7 +30,7 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 | **Pontos de Inclusão**| N/D                                           |
 | **Pontos de Extensão**| N/D                                           |
 
-## Fluxo Principal
+#### Fluxo Principal
 |    |                                                 |
 |-----------------------|-------------------------------------------------|
 | **Ações do Ator**     | **Ações do Sistema**                            |
@@ -40,7 +40,7 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 |                       | 4. O Sistema informa que a nota de papel-moeda foi aceita. |
 |                       | 5. O Sistema informa o saldo atual. Caso de Uso é encerrado. |
 
-## Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
+#### Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
 |                         |                                                    |
 |-------------------------|----------------------------------------------------|
 | **Ações do Ator**       | **Ações do Sistema**                               |
@@ -49,7 +49,7 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 | 3. O Cliente retira a nota de papel-moeda. |  |
 |  | 4. Volta ao passo 6 do Fluxo Principal. |
 
-# 1.3.2 CSU02 – Solicitar bilhete
+### 1.3.2 CSU02 – Solicitar bilhete
 
 |                        |                                                |
 |------------------------|------------------------------------------------|
@@ -62,8 +62,18 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 | **Pré-condições**      | N/D                                          |
 | **Pós-condição**       | Um bilhete é impresso e seu valor é debitado do saldo disponível. |
 | **Pontos de Inclusão** | N/D                                          |
+| **Pontos de Extensão** | N/D                                          |
 
+| **Fluxo Principal**    |                                                 |
+|------------------------|-------------------------------------------------|
+| **Ações do Ator**      | **Ações do Sistema**                           |
+| 1. O Cliente solicita devolução do saldo restante como troco. | 1. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
+|   | 2. O Sistema zera o valor do saldo.           |
+|                        | 3. O Sistema informa o saldo atual. Caso de Uso é encerrado. |
 
+# 2 Projeto Orientado a Objetos
+
+## 2.1 Diagrama de Classes Principal
 
 
 
