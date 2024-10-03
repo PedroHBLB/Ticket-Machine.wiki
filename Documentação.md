@@ -75,7 +75,20 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 
 ## 2.1 Diagrama de Classes Principal
 
+![Diagrama de Classe Principal](https://github.com/PedroHBLB/Ticket-Machine/blob/main/img/Diagrama%20de%20Classes%20Principal.png)
 
+## 2.2 Diagrama de Classes de interação
 
+![Diagrama de Classes de Interação](https://github.com/PedroHBLB/Ticket-Machine/blob/main/img/Diagrama%20de%20Classes%20de%20intera%C3%A7%C3%A3o.png)
 
+## 2.3 Diagrama de Sequência – Inserir dinheiro
 
+![Diagrama de Sequência - Inserir dinheiro](https://github.com/PedroHBLB/Ticket-Machine/blob/main/img/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Inserir%20dinheiro.png)
+
+## 2.4 Diagrama de Sequência – Solicitar bilhete
+
+![Diagrama de Sequência - Solicitar bilhete](https://github.com/PedroHBLB/Ticket-Machine/blob/main/img/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Solicitar%20bilhete.png)
+
+## 2.5 Diagrama de Sequência – Solicitar troco
+
+![Diagrama de Sequência - Solicitar troco](https://github.com/PedroHBLB/Ticket-Machine/blob/main/img/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Solicitar%20troco.png)
